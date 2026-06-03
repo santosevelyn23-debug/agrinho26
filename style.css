@@ -1,0 +1,14 @@
+body{
+    background-color: lightblue;
+    color: darkblue;
+    font-family: arial, helvetica,sans-serif;
+    display: flex;
+    justify-content: center;
+    height: 700px;
+    margin: 0;
+}
+button{
+    background-color: crimson;
+    color:blueviolet;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
